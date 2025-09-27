@@ -1,0 +1,35 @@
+# Environment variables and configuration
+.env
+.env.local
+
+# Database configuration (keep credentials private)
+config.php
+
+# GitHub workflows and templates
+.github/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PHP specific
+vendor/
+composer.lock
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# Session files (if stored in files)
+sessions/
+
+# Cache files
+cache/
